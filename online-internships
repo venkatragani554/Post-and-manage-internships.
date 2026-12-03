@@ -1,0 +1,210 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InternConnect | Online Internship Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>🎓 InternConnect</h2>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#internships">Internships</a>
+        <a href="#applications">My Applications</a>
+        <a href="#about">About</a>
+    </div>
+
+    <a href="#internships" class="nav-button">Find Internship</a>
+</nav>
+
+<header class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">YOUR CAREER STARTS HERE</span>
+
+        <h1>Find Your Dream <span>Internship</span></h1>
+
+        <p>
+            Discover exciting internship opportunities,
+            gain practical experience and build your future.
+        </p>
+
+        <a href="#internships" class="primary-button">
+            Explore Internships →
+        </a>
+    </div>
+</header>
+
+<main>
+
+<section class="stats">
+    <div>
+        <h2 id="totalInternships">0</h2>
+        <p>Available Internships</p>
+    </div>
+
+    <div>
+        <h2 id="totalApplications">0</h2>
+        <p>My Applications</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Online Access</p>
+    </div>
+</section>
+
+<section class="section" id="internships">
+
+    <div class="section-heading">
+        <div>
+            <span class="tag">OPPORTUNITIES</span>
+            <h2>Explore Internships</h2>
+            <p>Find the right opportunity for your skills.</p>
+        </div>
+    </div>
+
+    <div class="filters">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search role, company or skill..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Web Development">Web Development</option>
+            <option value="AI & ML">AI & ML</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Design">Design</option>
+            <option value="Marketing">Marketing</option>
+        </select>
+
+        <select id="modeFilter">
+            <option value="all">All Work Modes</option>
+            <option value="Remote">Remote</option>
+            <option value="Hybrid">Hybrid</option>
+        </select>
+
+    </div>
+
+    <div id="internshipList" class="internship-grid"></div>
+
+</section>
+
+<section class="section applications" id="applications">
+
+    <div class="section-heading">
+        <div>
+            <span class="tag">YOUR PROGRESS</span>
+            <h2>My Applications</h2>
+            <p>Track the internships you have applied for.</p>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Internship</th>
+                    <th>Company</th>
+                    <th>Date Applied</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="applicationList"></tbody>
+        </table>
+    </div>
+
+</section>
+
+<section class="about" id="about">
+    <h2>About InternConnect</h2>
+
+    <p>
+        InternConnect is an online internship portal designed
+        to connect students with companies and internship
+        opportunities. It helps students explore career options,
+        apply for internships and monitor their application progress.
+    </p>
+</section>
+
+</main>
+
+<!-- Application Modal -->
+
+<div class="modal hidden" id="applicationModal">
+
+    <div class="modal-content">
+
+        <button class="close-button" id="closeModal">×</button>
+
+        <h2>Apply for Internship</h2>
+
+        <p id="selectedInternship"></p>
+
+        <form id="applicationForm">
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Your Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="studentEmail"
+                placeholder="Your Email Address"
+                required
+            >
+
+            <input
+                type="text"
+                id="studentCollege"
+                placeholder="College / University"
+                required
+            >
+
+            <input
+                type="url"
+                id="resumeLink"
+                placeholder="Resume link (optional)"
+            >
+
+            <textarea
+                id="coverLetter"
+                placeholder="Why do you want this internship?"
+                required
+            ></textarea>
+
+            <button type="submit" class="primary-button">
+                Submit Application
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<footer>
+    <h3>🎓 InternConnect</h3>
+    <p>Connecting Students with Opportunities.</p>
+    <p>© 2026 InternConnect. All rights reserved.</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
